@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+<meta name="robots" content="noindex,nofollow"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>James 55 Alticlub</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Shrikhand&family=Oswald:wght@500;600&family=Libre+Franklin:wght@400;600&display=swap">
+<style>
+/* VOICE: warm, festive, a friend's invitation; facts plain and complete.
+   IDEA: the gig poster unfolded into a programme booklet.
+   PICTURE: the poster itself as cover, then a strip of real chalet photos.
+   COLOUR and TYPE: poster palette (night navy, cream, ochre, wine); Shrikhand + Alfa Slab for display, Oswald labels, Libre Franklin text.
+   LAYOUT: navy cover band, photo scroller, cream info sheets, navy footer. */
+:root{color-scheme:light dark;--navy:#1d3346;--night:#121f2b;--cream:#f5e6c8;--ochre:#f0a634;--wine:#8c2f39;--pink:#f3b9a0;
+--bg:light-dark(#f5e6c8,#121f2b);--card:light-dark(#fbf1dc,#1d3346);--ink:light-dark(#1d3346,#f5e6c8);--muted:light-dark(#5a5f63,#c9bba0);--line:light-dark(#e3cfa8,#2f4a60);--accent:light-dark(#8c2f39,#f0a634)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 'Libre Franklin',system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1120px;margin:0 auto}
+h2{font:400 clamp(32px,5vw,48px)/1.05 Shrikhand,cursive;margin:0 0 18px;text-wrap:balance;color:var(--accent)}
+h3{font:600 15px/1.2 Oswald,sans-serif;letter-spacing:.04em;margin:0 0 6px;color:var(--accent)}
+a{color:var(--accent)}
+.cover{background:var(--night);color:var(--cream);text-align:center}
+.cover img{display:block;width:min(100%,620px);height:auto;margin:0 auto;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.cover p{font:500 18px/1.4 Oswald,sans-serif;letter-spacing:.04em;margin:22px auto 0;max-width:46ch;color:var(--pink)}
+.story{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.story img{width:100%;height:auto;border:10px solid #fbeee0;box-shadow:8px 10px 0 rgba(29,51,70,.35);transform:rotate(-2deg)}
+.story p{margin:0 0 12px;max-width:62ch}
+.lede{font-size:19px}
+.gal{position:relative}
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.strip figure{flex:0 0 min(82vw,560px);margin:0;scroll-snap-align:start}
+.strip img{display:block;width:100%;height:clamp(240px,38vw,380px);object-fit:cover;border-radius:4px}
+.strip figcaption{font:500 14px Oswald,sans-serif;letter-spacing:.03em;color:var(--muted);margin-top:6px}
+.nav{display:flex;gap:10px;justify-content:flex-end;margin-bottom:12px}
+.nav button{width:44px;height:44px;border-radius:50%;border:2px solid var(--accent);background:transparent;color:var(--accent);font:600 20px Oswald,sans-serif;cursor:pointer}
+.nav button:focus-visible{outline:3px solid var(--ochre);outline-offset:2px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px}
+.fact p{margin:0}.fact .big{font:400 26px/1.1 'Alfa Slab One',serif;color:var(--ink);margin-bottom:6px}
+.nowrap{white-space:nowrap}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(18px,3vw,40px)}
+ul{padding-left:1.1em;margin:0}li{margin-bottom:6px}
+.note{font-size:14px;color:var(--muted)}
+.dark{background:var(--navy);color:var(--cream)}
+.dark h2{color:var(--ochre)}.dark a{color:var(--ochre)}.dark .note{color:#c9bba0}
+.ascent{display:flex;align-items:flex-end;gap:0;height:120px;margin:40px 0 18px}
+.ascent div{flex:1;background:var(--ochre);border-radius:3px 3px 0 0;position:relative}
+.ascent span{position:absolute;bottom:100%;left:0;font:500 13px Oswald,sans-serif;white-space:nowrap;padding-bottom:4px}
+footer{background:var(--night);color:#c9bba0;font-size:14px;text-align:center}
+footer b{font:400 26px Shrikhand,cursive;color:var(--cream);display:block;margin-bottom:6px}
+@media(max-width:700px){.story{grid-template-columns:1fr}.nav{display:none}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style></head><body>
+
+<section class="band cover">
+  <img src="img/affiche.jpg" alt="Affiche : James, 55 ans, Chalet Alticlub, Samoëns 1600, du jeudi 20 au dimanche 23 mai 2027" width="1080" height="1528">
+  <p>Trois nuits entre amis au Chalet Alticlub, Samoëns 1600. Toutes les infos sont ci-dessous.</p>
+</section>
+
+<section class="band"><div class="wrap story">
+  <div>
+    <h2>Là où tout a commencé</h2>
+    <p class="lede">À 16 ans, James arrive en France pour faire du ski de compétition. Son tout premier logement : Samoëns 1600, à deux pas de ce chalet.</p>
+    <p>Il passera quatre ans à Samoëns. Pour ses 55 ans, il remonte sur le plateau des Saix et nous invite tous là-haut, au pied des pistes du Grand Massif, face aux sommets.</p>
+  </div>
+  <img src="img/ete.jpg" alt="Le chalet Alticlub en été, dans les prés du plateau des Saix" width="1024" height="768" loading="lazy">
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap gal">
+  <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap">
+    <h2 style="margin-bottom:12px">Le chalet en images</h2>
+    <div class="nav"><button id="prev" aria-label="Photo précédente">‹</button><button id="next" aria-label="Photo suivante">›</button></div>
+  </div>
+  <div class="strip" id="strip" tabindex="0" aria-label="Photos du chalet"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>L’essentiel</h2>
+  <div class="facts">
+    <div class="fact"><h3>Quand</h3><p class="big">20 → 23 mai 2027</p><p>Arrivée <span class="nowrap">jeudi 20 mai dès 10 h</span>, départ <span class="nowrap">dimanche 23 mai à 18 h</span>. Trois nuits.</p></div>
+    <div class="fact"><h3>Où</h3><p class="big">Samoëns 1600</p><p>Chalet Alticlub, 1097 Plateau des Saix, 74340 Samoëns (Haute-Savoie), à environ 1 600 m d’altitude.</p></div>
+    <div class="fact"><h3>Combien de lits</h3><p class="big">50 lits simples</p><p>11 chambres, draps fournis. Le chalet est rien qu’à nous : un seul groupe à la fois.</p></div>
+    <div class="fact"><h3>Combien ça coûte</h3><p class="big">≈ 255 € par personne</p><p>Pour les 3 nuits, tout compris : lit et draps, repas et boissons. À prix coûtant, sans marge. Le montant exact suivra avec la confirmation.</p></div>
+  </div>
+</div></section>
+
+<section class="band dark"><div class="wrap cols">
+  <div>
+    <h2>Le chalet</h2>
+    <ul>
+      <li>Grand chalet savoyard indépendant d’environ 600 m², au pied des pistes</li>
+      <li>11 chambres, 50 lits simples, draps fournis</li>
+      <li>3 blocs sanitaires avec douches et WC</li>
+      <li>Salle à manger, salon, salle d’activités et TV, salle de jeux</li>
+      <li>Grande cuisine : on s’organise nous-mêmes (gestion libre)</li>
+      <li>Terrasse et barbecue face aux montagnes</li>
+    </ul>
+  </div>
+  <div>
+    <h2>La fête</h2>
+    <ul>
+      <li>Soirée DJ avec sono et jeux de lumière</li>
+      <li>Tireuse à bière sur place</li>
+      <li>Repas partagés à la grande table, apéros en terrasse</li>
+      <li>Les propriétaires le disent : aucun risque de gêner le voisinage</li>
+    </ul>
+    <p class="note" style="margin-top:14px">Pas de tentes ni de tipis sur le terrain (règle de l’assurance du chalet). Tout le monde dort à l’intérieur.</p>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap cols">
+  <div>
+    <h2>Y aller</h2>
+    <p><b>En voiture, environ 1 h 15 depuis Genève.</b> Autoroute A40 direction Chamonix, sortie Cluses, puis Taninges et Samoëns. À Samoëns, suivre la route du plateau des Saix et de Samoëns 1600.</p>
+    <p><b>En train :</b> jusqu’à Cluses, puis taxi ou navette (environ 40 min). Pensez au covoiturage : on vous mettra en contact.</p>
+    <p><a href="https://www.google.com/maps/search/?api=1&query=Alticlub+1097+Plateau+des+Saix+74340+Samo%C3%ABns">Ouvrir l’adresse dans Google Maps</a></p>
+    <div class="ascent" aria-label="Altitudes : Genève 375 m, Samoëns village 700 m, chalet 1 600 m">
+      <div style="height:23%"><span>Genève 375 m</span></div>
+      <div style="height:44%;margin-left:6px"><span>Samoëns 700 m</span></div>
+      <div style="height:100%;margin-left:6px;background:var(--wine)"><span>Chalet 1 600 m</span></div>
+    </div>
+  </div>
+  <div>
+    <h2>Dans ton sac</h2>
+    <ul>
+      <li>Une polaire et une veste chaude : à 1 600 m, les soirées de mai sont fraîches et il peut rester de la neige</li>
+      <li>Des chaussures de marche pour les balades</li>
+      <li>Une serviette de toilette et ta trousse</li>
+      <li>Des chaussons pour le chalet</li>
+      <li>Ta tenue de soirée et ton énergie pour la piste de danse</li>
+    </ul>
+    <h2 style="margin-top:26px">Autour</h2>
+    <ul>
+      <li>Randonnées depuis la porte du chalet sur le plateau des Saix</li>
+      <li>Le village de Samoëns et son marché</li>
+      <li>Le cirque du Fer-à-Cheval, à Sixt, à environ 40 minutes</li>
+    </ul>
+  </div>
+</div></section>
+
+<footer class="band">
+  <b>Tu es le bienvenu !</b>
+  <p style="margin:0">James, 55 ans · Chalet Alticlub, Samoëns 1600 · 20-23 mai 2027</p>
+  <p class="note" style="margin:8px 0 0;color:#9fa7a8">Photos : annonces publiques du Chalet Alticlub (GrandsGites, Haute-Savoie Mont-Blanc Tourisme).</p>
+</footer>
+
+<script>
+{
+const P=[['ete','Le chalet en été, sur le plateau des Saix'],['plateau','Le chalet face aux sommets'],['nuit','Le chalet de nuit, terrasse éclairée'],['vue','La vue depuis le chalet'],['hiver','Samoëns 1600 sous la neige'],['table','La grande table'],['salle','La salle à manger'],['salon','Le salon'],['salon2','La salle d’activités'],['chambre','Une chambre'],['mezza','Chambre avec mezzanine'],['sdb','Un des blocs sanitaires'],['lac','La vallée en hiver']];
+const s=document.getElementById('strip');
+s.innerHTML=P.map(([f,c])=>`<figure><img src="img/${f}.jpg" alt="${c}" loading="lazy"><figcaption>${c}</figcaption></figure>`).join('');
+const step=d=>{const w=s.querySelector('figure').getBoundingClientRect().width+14;s.scrollBy({left:d*w,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
+document.getElementById('prev').onclick=()=>step(-1);
+document.getElementById('next').onclick=()=>step(1);
+s.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+}
+</script>
+</body></html>
